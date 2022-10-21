@@ -5,7 +5,7 @@ this repo contains all the streamed cars for those who run on a lower version of
 they include
 
 all car sounds
-all cars and its mods
+all cars and its mods (this also bypasses the gtav double clutch nerf)
 
 
 
